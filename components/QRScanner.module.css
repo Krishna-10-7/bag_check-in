@@ -1,0 +1,19 @@
+.scannerContainer {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.scanner {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.status {
+    text-align: center;
+    color: #facc15;
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-family: 'Feast Of Flesh BB', cursive;
+}

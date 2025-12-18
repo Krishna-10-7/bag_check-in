@@ -1,0 +1,110 @@
+.card {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 16px;
+    padding: 1.25rem;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-left: 5px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card.checkedin {
+    border-left-color: #22c55e;
+}
+
+.card.checkedout {
+    border-left-color: #6b7280;
+    opacity: 0.7;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.seatLabel {
+    font-weight: 700;
+    font-size: 1.2rem;
+    font-family: 'Feast Of Flesh BB', cursive;
+    color: #facc15;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 0.25rem 0.75rem;
+    border-radius: 8px;
+    text-shadow: 1px 1px 0 #000;
+}
+
+.status {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.3rem 0.75rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.status.checkedin {
+    background: rgba(34, 197, 94, 0.2);
+    color: #22c55e;
+    border: 1px solid #22c55e;
+}
+
+.status.checkedout {
+    background: rgba(107, 114, 128, 0.2);
+    color: #9ca3af;
+    border: 1px solid #6b7280;
+}
+
+.userInfo h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+    color: #ffffff;
+    font-family: 'Feast Of Flesh BB', cursive;
+}
+
+.email,
+.phone {
+    margin: 0;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.times {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.timeRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0.25rem;
+}
+
+.checkoutBtn {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Feast Of Flesh BB', cursive;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.3);
+}
+
+.checkoutBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
