@@ -1,0 +1,48 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int      @id @default(autoincrement())
+  name     String
+  email    String   @unique
+  phone    String
+  qrCode   String   @unique
+  checkIn  DateTime @default(now())
+  bags     Bag[]
+}
+
+model Bag {
+  id       Int       @id @default(autoincrement())
+  userId   Int
+  user     User      @relation(fields: [userId], references: [id])
+  seatId   Int
+  seat     Seat      @relation(fields: [seatId], references: [id])
+  status   String    @default("CHECKED_IN")
+  inTime   DateTime  @default(now())
+  outTime  DateTime?
+}
+
+model Seat {
+  id       Int     @id @default(autoincrement())
+  row      Int
+  column   Int
+  label    String
+  status   String  @default("AVAILABLE")
+  bags     Bag[]
+  @@unique([row, column])
+}
+
+model Config {
+  id    Int    @id @default(autoincrement())
+  key   String @unique
+  value String
+}
