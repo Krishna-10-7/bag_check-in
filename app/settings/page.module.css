@@ -1,0 +1,200 @@
+.container {
+    min-height: 100vh;
+    padding: 1.5rem;
+    position: relative;
+    /* Noise texture + radial gradient background */
+    background:
+        url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48ZmlsdGVyIGlkPSJub2lzZSI+PGZlVHVyYnVsZW5jZSBiYXNlRnJlcXVlbmN5PSIwLjkiIG51bU9jdGF2ZXM9IjQiIHN0aXRjaFRpbGVzPSJzdGl0Y2giLz48L2ZpbHRlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoI25vaXNlKSIgb3BhY2l0eT0iMC40Ii8+PC9zdmc+"),
+        radial-gradient(ellipse at center, #dc2626 25%, #991b1b 75%, #000000 125%);
+    background-size: 256px 256px, 100% 100%;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 2rem;
+    font-family: 'Feast Of Flesh BB', cursive;
+    text-shadow: 2px 2px 0 #000;
+    margin: 0;
+}
+
+.backBtn {
+    color: #facc15;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.backBtn:hover {
+    color: #fef08a;
+}
+
+.currentConfig {
+    background: rgba(0, 0, 0, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+    animation: fadeInUp 0.5s ease-out 0.2s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.currentConfig h2 {
+    color: #ffffff;
+    font-family: 'Feast Of Flesh BB', cursive;
+    font-size: 1.2rem;
+    margin: 0 0 0.5rem;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.currentConfig p {
+    color: rgba(255, 255, 255, 0.8);
+    margin: 0;
+}
+
+.currentConfig strong {
+    color: #22c55e;
+}
+
+.notConfigured {
+    color: #facc15 !important;
+}
+
+.form {
+    background: rgba(0, 0, 0, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 2rem;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+    animation: fadeInUp 0.5s ease-out 0.4s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.form h2 {
+    color: #ffffff;
+    font-family: 'Feast Of Flesh BB', cursive;
+    font-size: 1.3rem;
+    margin: 0 0 1rem;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.warning {
+    background: rgba(251, 191, 36, 0.15);
+    border: 2px solid rgba(251, 191, 36, 0.4);
+    border-radius: 12px;
+    padding: 1rem;
+    color: #facc15;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.inputGroup {
+    margin-bottom: 1rem;
+}
+
+.inputGroup label {
+    display: block;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.inputGroup input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.inputGroup input:focus {
+    outline: none;
+    border-color: #facc15;
+}
+
+.preview {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1rem;
+    border-radius: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.preview strong {
+    color: #facc15;
+    font-family: 'Feast Of Flesh BB', cursive;
+}
+
+.form button {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-family: 'Feast Of Flesh BB', cursive;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.3);
+}
+
+.form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
+}
+
+.form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.message {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    font-family: 'Feast Of Flesh BB', cursive;
+}
+
+.message.success {
+    background: rgba(34, 197, 94, 0.2);
+    border: 2px solid #22c55e;
+    color: #22c55e;
+}
+
+.message.error {
+    background: rgba(239, 68, 68, 0.2);
+    border: 2px solid #ef4444;
+    color: #ef4444;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
